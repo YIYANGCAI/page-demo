@@ -4,6 +4,7 @@ main:
     conference_short: ICLR 2027
     conference: The Fifteenth International Conference on Learning Representations
     image: assets/gif/sr2v_iclr2027.gif
+    pdf: https://arxiv.org/abs/2612.46912
     page: https://sr2v-demo.github.io/
     
   - title: "HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement"
